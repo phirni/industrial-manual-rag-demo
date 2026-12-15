@@ -1,0 +1,5 @@
+numpy>=1.26
+pypdf[crypto]>=5.0
+fonttools>=4.0
+sentence-transformers>=3.0
+
