@@ -1,0 +1,51 @@
+[
+  {
+    "id": "Q01",
+    "question": "Which factors influence cyclone collection efficiency?",
+    "gold": [{"source": "epa-cam-cyclones-review-draft.pdf", "page": 1}],
+    "should_abstain": false
+  },
+  {
+    "id": "Q02",
+    "question": "How does pressure differential relate to cyclone performance?",
+    "gold": [{"source": "epa-cam-cyclones-review-draft.pdf", "page": 2}],
+    "should_abstain": false
+  },
+  {
+    "id": "Q03",
+    "question": "Which instruments can measure inlet gas velocity or flow in monitoring approach 12a?",
+    "gold": [{"source": "epa-cam-cyclones-review-draft.pdf", "page": 4}],
+    "should_abstain": false
+  },
+  {
+    "id": "Q04",
+    "question": "How often should inlet gas velocity be measured in approach 12a?",
+    "gold": [{"source": "epa-cam-cyclones-review-draft.pdf", "page": 4}],
+    "should_abstain": false
+  },
+  {
+    "id": "Q05",
+    "question": "What instrument quality-control procedure does approach 12a require?",
+    "gold": [{"source": "epa-cam-cyclones-review-draft.pdf", "page": 4}],
+    "should_abstain": false
+  },
+  {
+    "id": "Q06",
+    "question": "How many data points per hour are required for large emission units?",
+    "gold": [{"source": "epa-cam-cyclones-review-draft.pdf", "page": 5}],
+    "should_abstain": false
+  },
+  {
+    "id": "Q07",
+    "question": "What is the serial number of the cyclone installed at a particular plant?",
+    "gold": [],
+    "should_abstain": true
+  },
+  {
+    "id": "Q08",
+    "question": "What inlet gas temperature threshold must trigger an automatic plant shutdown?",
+    "gold": [],
+    "should_abstain": true
+  }
+]
+
